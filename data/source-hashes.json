@@ -1,20 +1,20 @@
 {
   "fhm-vaccinationer-overview": {
-    "hash": "6908ae16acd8ed9dc882e024684c9aa86392ecd12b24fb9cd43b6b71976ebc14",
+    "hash": "1da9a760e3d5ddf83f765fdf2aab996edc8fa485fdae5b8040887bc1b496adf9",
     "label": "Folkhälsomyndigheten — Vaccinationer (översikt)",
     "url": "https://www.folkhalsomyndigheten.se/smittskydd-beredskap/vaccinationer/",
-    "lastChecked": "2026-12-04T15:28:06.788Z"
+    "lastChecked": "2026-12-10T23:38:07.801Z"
   },
   "rikshandboken-barnvaccin": {
     "hash": "f2f6fd7cfa4c6bb4dd8ebf96554741228acf093045afeeb96f33140f60859ad9",
     "label": "Rikshandboken — Barnvaccinationer",
     "url": "https://www.rikshandboken-bhv.se/halsobesok/vaccinationer/",
-    "lastChecked": "2026-12-04T15:28:08.655Z"
+    "lastChecked": "2026-12-10T23:38:09.148Z"
   },
   "who-yellow-fever": {
     "hash": "a91b42951798edd1c329d47346be216140573553dca64b5e279d801647da40b8",
     "label": "WHO — Yellow Fever (IHR vaccination requirements)",
     "url": "https://www.who.int/health-topics/yellow-fever",
-    "lastChecked": "2026-12-04T15:28:09.482Z"
+    "lastChecked": "2026-12-10T23:38:09.522Z"
   }
 }
